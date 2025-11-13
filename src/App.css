@@ -1,38 +1,52 @@
-.App {
-  text-align: center;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Poppins, Arial;
+  /* background: linear-gradient(135deg, #5f3df5 0%, #8b5cf6 50%, #a78bfa 100%); */
+  background-attachment: fixed;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.page-wrapper {
+  padding: 40px;
+}
+.main-panel {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(25px);
+  border-radius: 30px;
+  padding: 30px;
+  margin: 25px auto;
+  width: 95%;
+  max-width: 800px;
+  /* max-height: 1000px; */
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: -150px;
+  left: -150px;
+  width: 400px;
+  height: 400px;
+  background: #7c3aed;
+  filter: blur(180px);
+  opacity: 0.5;
+  border-radius: 50%;
+  z-index: -1;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
+body::after {
+  content: "";
+  /* position: absolute; */
+  position: fixed;
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  bottom: -150px;
+  right: -150px;
+  width: 350px;
+  height: 350px;
+  background: #a78bfa;
+  filter: blur(180px);
+  opacity: 0.4;
+  border-radius: 50%;
+  z-index: -1;
 }

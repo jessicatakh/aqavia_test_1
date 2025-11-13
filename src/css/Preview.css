@@ -1,0 +1,107 @@
+.preview-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.box {
+  background: #7a67ef;
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+  transition: 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-3px);
+}
+
+.box h2 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 22px;
+
+
+}
+
+.grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 25px;
+  overflow: hidden;
+
+
+
+  padding-bottom: 10px;
+}
+.grid.scroll {
+  overflow-x: auto;
+}
+
+.grid.scroll::-webkit-scrollbar {
+  height: 10px;
+}
+
+.grid.scroll::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+
+.grid.scroll::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.35);
+  border-radius: 10px;
+}
+
+.grid.scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.6);
+}
+
+
+.card {
+
+
+  min-width: 170px;
+  height: 170px;
+  background: #8a78ff;
+  border-radius: 25px;
+  padding: 10px;
+
+
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+
+.thumb {
+  width: 100%;
+  height: 100%;
+
+
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+
+.audio-card audio {
+  width: 100%;
+}
+
+.add-card {
+  cursor: pointer;
+
+
+}
+
+.add-btn {
+  width: 80px;
+  height: 80px;
+  
+  font-size: 40px;
+  background: white;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
